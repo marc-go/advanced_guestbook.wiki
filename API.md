@@ -3,7 +3,7 @@
 ## Entries
 
 #### /api/entries/get.php
-*Method* GET
+*Method* GET <br>
 *Authentication required* No
 
 *Request Example*
